@@ -13,5 +13,5 @@ window.CREATOR_CONFIG = {
     { title: 'Add a conversation', type: 'Behind the scenes', youtubeUrl: '' }
   ],
   socials: { instagram: 'https://www.instagram.com/motaung.wav', tiktok: 'https://www.tiktok.com/@motaung.mp4', facebook: 'https://www.facebook.com/motaung.za', email: 'mc.manyeli@gmail.com' },
-  release: { songTitle: 'Dahood (feat. Khadeshe)', title: 'New music<br><em>on the way.</em>', description: 'A new release is taking shape. Follow the journey and be first to hear it when it lands.', date: 'December 2026', format: 'Single', artwork: 'assets/dahood-official-cover.png', dateConfirmed: false, calendarDate: '' } // Set dateConfirmed to true and calendarDate to YYYY-MM-DD when official
+  release: { songTitle: 'Dahood (feat. Khadeshe)', title: 'New music<br><em>on the way.</em>', description: 'A new release is taking shape. Follow the journey and be first to hear it when it lands.', date: '22 December 2026', format: 'Single', artwork: 'assets/dahood-official-cover.png', dateConfirmed: true, calendarDate: '2026-12-22' } // Set dateConfirmed to true and calendarDate to YYYY-MM-DD when official
 };
